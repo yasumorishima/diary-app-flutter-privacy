@@ -31,7 +31,7 @@ For users in regions where the law requires app stores to share age information 
 ## 2. How We Use Information
 
 The collected information is used for the following purposes:
-- Providing diary functionality (local storage only)
+- Providing diary functionality
 - Improving the App
 
 ## 3. Data Storage
@@ -68,7 +68,7 @@ You can delete diary entries one at a time, or all at once, within the App. Dele
 
 Copies made before you deleted them may still contain them:
 - Files you created with the App's export feature (you can delete them from the App's restore list)
-- Your Google Drive backup (entries deleted one at a time are removed at the next backup; if you delete everything at once the backup stays, so delete it as described in 5.4)
+- Your Google Drive backup (entries deleted one at a time are removed at the next backup, but can return if another device still has them and backs up; if you delete everything at once the backup stays, so delete it as described in 5.4)
 - Your Android device backup (replaced with the new contents the next time the device backs up)
 
 ### 5.2 Deleting All App Data

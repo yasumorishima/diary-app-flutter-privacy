@@ -1,6 +1,6 @@
 # Terms of Service
 
-**Last Updated: November 28, 2026**
+**Last Updated: December 26, 2026**
 
 These Terms of Service (the "Terms") govern your use of Daily Diary (the "App"). By using the App, you agree to be bound by these Terms.
 
@@ -14,7 +14,7 @@ The App is a mobile application for recording and managing diary entries. Users 
 The App is available to users aged 13 and above. Users under 13 must obtain parental consent before using the App.
 
 ### 2.2 Account
-The App does not require account registration. All data is stored locally on your device.
+The App does not require account registration. Data is stored on your device. If a backup is turned on, it is also stored in your own Google account (see the Privacy Policy).
 
 ### 2.3 Fees
 The App is free to use. No advertisements are displayed within the App.
