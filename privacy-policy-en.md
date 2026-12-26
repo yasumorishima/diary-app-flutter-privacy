@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last Updated: November 28, 2026**
+**Last Updated: December 26, 2026**
 
 Daily Diary (hereinafter referred to as "the App") respects the privacy of our users and is committed to protecting personal information. This Privacy Policy explains what information the App collects and how it is used.
 
@@ -13,8 +13,10 @@ The App stores the following information locally on your device:
 - Mood records
 - Tag information
 
-**This information is stored only on your device and is NOT sent to external servers.**
-(Only if you enable the optional Google Drive backup feature, your data is also stored in your own Google Drive. See Section 4, "Google Sign-In and Google Drive Backup (Optional)".)
+**This information is stored on your device and is NOT sent to the developer's servers.**
+It is also stored in your own Google account in these two cases only. See Section 4 for details.
+- You enable the optional Google Drive backup feature
+- Device backup is turned on on your Android device
 
 ### 1.2 Automatically Collected Information
 Since version 1.0.44 the App shows no ads and contains no ad SDK (Google AdMob). It does not automatically collect an advertising ID, device information or usage data.
@@ -29,13 +31,14 @@ For users in regions where the law requires app stores to share age information 
 ## 2. How We Use Information
 
 The collected information is used for the following purposes:
-- Providing diary functionality (local storage only)
+- Providing diary functionality
 - Improving the App
 
 ## 3. Data Storage
 
-- **Diary Data**: Stored only in local storage on your device. The developer and third parties cannot access this data.
+- **Diary Data**: Stored in local storage on your device. The developer cannot access this data.
 - **Google Drive Backup (Optional)**: If enabled, your diary data is also stored in a dedicated app area (appDataFolder) inside your own Google Drive. Only this App can access that area; the developer cannot access it at all.
+- **Android Device Backup**: If device backup is turned on, the App's data, including your diary, is also stored in the backup of your own Google account. The developer cannot access it.
 
 ## 4. Third-Party Services
 
@@ -46,7 +49,14 @@ The App offers an optional Google Drive backup feature. When you enable it:
 
 - The App uses Google Sign-In. It accesses only your basic account information (such as your email address, for display) and a dedicated app area in your Google Drive (appDataFolder; scope: drive.appdata).
 - Your diary backup is stored **only in the dedicated app area of your own Google Drive**. It is never sent to the developer’s servers, and the developer cannot read your backup.
-- If you do not use this feature, no Google account is required and your diary data never leaves your device.
+- If you do not use this feature, you do not need to sign in to Google in the App.
+
+### Android Device Backup
+Android can automatically back up app data to the device owner's Google account and move it to a new device. The App takes part in this so that your diary is not lost when you change phones.
+
+- If device backup is turned on, Android stores the App's data, including your diary. This happens even if you have not signed in to Google in the App.
+- It is stored in your own Google account, and the developer cannot read it.
+- You can turn device backup off, or delete an existing backup, in your device settings (usually Settings > Google > Backup, or Settings > System > Backup; this varies by device). Turning it off also stops the backup of your other apps.
 
 Google Privacy Policy:
 https://policies.google.com/privacy
@@ -54,11 +64,16 @@ https://policies.google.com/privacy
 ## 5. Data Deletion
 
 ### 5.1 Deleting Data Within the App
-You can delete individual diary entries within the App. Deleted diary data is permanently removed from your device and cannot be recovered.
+You can delete diary entries one at a time, or all at once, within the App. Deleted entries disappear from the App, and this cannot be undone.
+
+Copies made before you deleted them may still contain them:
+- Files you created with the App's export feature (you can delete them from the App's restore list)
+- Your Google Drive backup (entries deleted one at a time are removed at the next backup, but can return if another device still has them and backs up; if you delete everything at once the backup stays, so delete it as described in 5.4)
+- Your Android device backup (replaced with the new contents the next time the device backs up)
 
 ### 5.2 Deleting All App Data
 You can delete all data from the App using either of the following methods:
-- **Uninstalling the App**: Uninstalling the App will delete all diary data stored on your device.
+- **Uninstalling the App**: Uninstalling the App will delete all diary data stored on your device. If device backup is turned on, your diary may come back from the backup when you reinstall the App.
 - **Clearing App Storage**: Go to Android Settings > Apps > Daily Diary > Storage > Clear Data to delete all app data.
 
 ### 5.3 Data Export
